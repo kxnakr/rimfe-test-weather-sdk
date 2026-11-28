@@ -9,3 +9,5 @@ const forecast = await client.forecast("Berlin");
 ```
 
 See [the docs](docs/) for every option.
+
+See the configuration page for every client option.
